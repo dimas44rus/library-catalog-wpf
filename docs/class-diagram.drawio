@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-22T00:00:00.000Z" agent="Mozilla/5.0" version="29.6.1" type="device">
+  <diagram id="classes" name="Диаграмма классов">
+    <mxGraphModel dx="1440" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Диаграмма классов" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=30;fontStyle=1;fontColor=#18324b;" vertex="1" parent="1">
+          <mxGeometry x="70" y="35" width="1100" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="user" value="&lt;div style=&quot;background:#1c6571;color:#ffffff;padding:9px;text-align:center;font-size:19px;font-weight:bold&quot;&gt;Пользователь&lt;/div&gt;&lt;b&gt;СВОЙСТВА&lt;/b&gt;&lt;br&gt;id: int&lt;br&gt;логин: string&lt;br&gt;роль: Роль&lt;hr&gt;&lt;b&gt;ОПЕРАЦИИ&lt;/b&gt;&lt;br&gt;Войти()&lt;br&gt;Выйти()" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;arcSize=8;strokeColor=#b9c9d5;strokeWidth=2;fillColor=#ffffff;fontColor=#243a4e;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="70" y="235" width="310" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="news" value="&lt;div style=&quot;background:#1c6571;color:#ffffff;padding:9px;text-align:center;font-size:19px;font-weight:bold&quot;&gt;Новость&lt;/div&gt;&lt;b&gt;СВОЙСТВА&lt;/b&gt;&lt;br&gt;id: int&lt;br&gt;заголовок: string&lt;br&gt;текст: string&lt;br&gt;дата публикации: DateTime&lt;br&gt;категория: Категория&lt;br&gt;автор: string&lt;br&gt;просмотры: int&lt;br&gt;статус: Статус&lt;hr&gt;&lt;b&gt;ОПЕРАЦИИ&lt;/b&gt;&lt;br&gt;УвеличитьПросмотры()&lt;br&gt;Изменить()" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;arcSize=8;strokeColor=#b9c9d5;strokeWidth=2;fillColor=#ffffff;fontColor=#243a4e;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="500" y="170" width="430" height="485" as="geometry" />
+        </mxCell>
+        <mxCell id="category" value="&lt;div style=&quot;background:#1c6571;color:#ffffff;padding:9px;text-align:center;font-size:19px;font-weight:bold&quot;&gt;Категория&lt;/div&gt;&lt;b&gt;СВОЙСТВА&lt;/b&gt;&lt;br&gt;id: int&lt;br&gt;название: string&lt;br&gt;описание: string&lt;br&gt;число новостей: int&lt;hr&gt;&lt;b&gt;ОПЕРАЦИИ&lt;/b&gt;&lt;br&gt;ДобавитьНовость()&lt;br&gt;УдалитьНовость()" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;arcSize=8;strokeColor=#b9c9d5;strokeWidth=2;fillColor=#ffffff;fontColor=#243a4e;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="220" width="320" height="425" as="geometry" />
+        </mxCell>
+        <mxCell id="category-relation" value="0..*     относится к     1" style="endArrow=none;startArrow=none;html=1;strokeColor=#3b6f7d;strokeWidth=2;fontSize=13;fontColor=#425d6f;labelBackgroundColor=#f4f7fa;" edge="1" parent="1" source="news" target="category">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
