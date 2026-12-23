@@ -4,22 +4,39 @@
 
 ### Диаграмма Use Case
 
-Диаграмма описывает взаимодействие читателя и библиотекаря с информационной системой.
+Диаграмма описывает взаимодействие читателя и библиотекаря с каталогом. Исходная диаграмма сохранена без изменений.
 
 ![Диаграмма Use Case приложения «Библиотечный каталог»](docs/use-case-diagram.png)
 
-Редактируемый исходник: [use-case-diagram.drawio](docs/use-case-diagram.drawio). Версия для печати: [use-case-diagram.pdf](docs/use-case-diagram.pdf).
+Редактируемый исходник находится в [use-case-diagram.drawio](docs/use-case-diagram.drawio), версия для печати — в [use-case-diagram.pdf](docs/use-case-diagram.pdf).
 
 ### Диаграмма классов
 
-![Диаграмма классов](docs/class-diagram.png)
+![Диаграмма классов библиотеки](docs/class-diagram.png)
 
-Редактируемый исходник: [class-diagram.drawio](docs/class-diagram.drawio). Векторная версия: [class-diagram.svg](docs/class-diagram.svg).
+Исходник Draw.io находится в [class-diagram.drawio](docs/class-diagram.drawio). Также доступны [PDF](docs/class-diagram.pdf) и [SVG](docs/class-diagram.svg).
 
-### Диаграмма последовательности
+### Диаграммы последовательности
 
-![Диаграмма последовательности](docs/sequence-diagram.png)
+Подготовлены сценарии добавления, редактирования и удаления книги, просмотра каталога и карточки, поиска, бронирования, выдачи и возврата.
 
-Показан сценарий просмотра новости и увеличения счётчика просмотров. Редактируемый исходник: [sequence-diagram.drawio](docs/sequence-diagram.drawio). Векторная версия: [sequence-diagram.svg](docs/sequence-diagram.svg).
+![Диаграмма последовательности для добавления книги](docs/sequence-diagrams-preview.png)
 
-Краткое описание выполненной работы: [Описание_работы.txt](docs/Описание_работы.txt).
+Все девять сценариев собраны в [sequence-diagrams.drawio](docs/sequence-diagrams.drawio) и [sequence-diagrams.pdf](docs/sequence-diagrams.pdf). Отдельные исходники Draw.io находятся в [diagrams](diagrams/).
+
+### Диаграммы состояний
+
+Диаграммы показывают состояния объектов и переходы в тех же девяти сценариях.
+
+![Диаграмма состояний для добавления книги](docs/state-diagrams-preview.png)
+
+Все сценарии собраны в [state-diagrams.drawio](docs/state-diagrams.drawio) и [state-diagrams.pdf](docs/state-diagrams.pdf). Отдельные исходники Draw.io находятся в [diagrams](diagrams/).
+
+### Пересборка исходников
+
+Сначала создаются общие исходники диаграмм, затем они разделяются на отдельные диаграммы по сценариям.
+
+```powershell
+py _build_diagrams.py
+py build_library_diagrams.py
+```

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Codex" version="32.4.1">
+  <diagram id="state-03" name="Удаление книги">
+    <mxGraphModel dx="1900" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="subtitle" parent="1" vertex="1" value="Состояния и переходы объекта в сценарии «Удаление книги»." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;fontFamily=Arial;fontSize=12;fontColor=#475569;">
+          <mxGeometry x="30" y="58" width="1300" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" vertex="1" value="Диаграмма состояния — Удаление книги" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=22;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="30" y="15" width="1000" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="selected" parent="1" vertex="1" value="Книга выбрана" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;strokeColor=#54657A;fillColor=#F6F8FB;">
+          <mxGeometry x="195" y="230" width="215" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="confirm" parent="1" vertex="1" value="Подтверждение удаления" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;strokeColor=#54657A;fillColor=#F6F8FB;">
+          <mxGeometry x="615" y="230" width="215" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="deleting" parent="1" vertex="1" value="Удаление записи" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;strokeColor=#54657A;fillColor=#F6F8FB;">
+          <mxGeometry x="1050" y="230" width="215" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="error" parent="1" vertex="1" value="Показать ошибку" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;strokeColor=#54657A;fillColor=#F6F8FB;">
+          <mxGeometry x="1050" y="450" width="215" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="deleted" parent="1" vertex="1" value="Книга удалена" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;strokeColor=#54657A;fillColor=#F6F8FB;">
+          <mxGeometry x="1500" y="230" width="215" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="initial" parent="1" vertex="1" style="ellipse;html=1;aspect=fixed;fillColor=#334155;strokeColor=#334155;">
+          <mxGeometry x="55" y="237" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="final" parent="1" vertex="1" style="ellipse;html=1;aspect=fixed;fillColor=#FFFFFF;strokeColor=#334155;strokeWidth=2;">
+          <mxGeometry x="1750" y="249" width="26" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="final-inner" parent="1" vertex="1" style="ellipse;html=1;aspect=fixed;fillColor=#334155;strokeColor=#334155;">
+          <mxGeometry x="1757" y="256" width="12" height="12" as="geometry" />
+        </mxCell>
+        <mxCell id="transition-initial" parent="1" edge="1" source="initial" target="selected" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#52657D;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="transition-1" parent="1" edge="1" source="selected" target="confirm" value="Удалить" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#66768A;fontSize=12;labelBackgroundColor=#FFFFFF;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="transition-2" parent="1" edge="1" source="confirm" target="deleting" value="Да" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#66768A;fontSize=12;labelBackgroundColor=#FFFFFF;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="transition-3" parent="1" edge="1" source="confirm" target="final" value="Отмена" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#66768A;fontSize=12;labelBackgroundColor=#FFFFFF;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="transition-4" parent="1" edge="1" source="deleting" target="deleted" value="Успех" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#66768A;fontSize=12;labelBackgroundColor=#FFFFFF;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="transition-5" parent="1" edge="1" source="deleting" target="error" value="Ошибка БД" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#66768A;fontSize=12;labelBackgroundColor=#FFFFFF;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="transition-6" parent="1" edge="1" source="deleted" target="final" value="Готово" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#66768A;fontSize=12;labelBackgroundColor=#FFFFFF;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="transition-7" parent="1" edge="1" source="error" target="final" value="Закрыть" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#66768A;fontSize=12;labelBackgroundColor=#FFFFFF;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" vertex="1" value="Чёрный круг — начальное состояние. Двойной круг — конечное состояние." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;strokeColor=none;fillColor=none;">
+          <mxGeometry x="55" y="690" width="1250" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
