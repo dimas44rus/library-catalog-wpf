@@ -101,6 +101,8 @@ def add_relation(
     label: str,
     ports: tuple[float, float, float, float],
     waypoints: tuple[tuple[int, int], ...] = (),
+    start_arrow: str = "none",
+    start_fill: int | None = None,
 ) -> None:
     relation = next(
         (cell for cell in root.iter("mxCell") if cell.get("id") == relation_id),
@@ -119,11 +121,12 @@ def add_relation(
             "value": label,
             "style": (
                 "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;"
-                "jettySize=auto;html=1;endArrow=none;startArrow=none;"
+                f"jettySize=auto;html=1;endArrow=none;startArrow={start_arrow};"
                 "strokeColor=#52657D;fontFamily=Arial;fontSize=12;"
                 "labelBackgroundColor=#FFFFFF;"
                 f"exitX={ports[0]};exitY={ports[1]};"
                 f"entryX={ports[2]};entryY={ports[3]};"
+                + (f"startFill={start_fill};" if start_fill is not None else "")
             ),
         }
     )
@@ -144,8 +147,11 @@ def build_class_diagram() -> None:
     root = graph.find("root")
     relations = [
         ("rel-role-user", "role", "user", "1 — 0..*", (1, 0.5, 0, 0.5), ()),
-        ("rel-book-copy", "book", "copy", "1 — 0..*", (1, 0.5, 0, 0.5), ()),
-        ("rel-user-reservation", "user", "reservation", "1 — 0..*", (0.5, 1, 0.5, 0), ()),
+        # A Book owns its physical copies. A filled diamond is a UML composition.
+        ("rel-book-copy", "book", "copy", "1 — 0..*", (1, 0.5, 0, 0.5), (), "diamond", 1),
+        # Reservations and loans can be represented independently, so their
+        # connection to the user is a shared aggregation with an open diamond.
+        ("rel-user-reservation", "user", "reservation", "1 — 0..*", (0.5, 1, 0.5, 0), (), "diamond", 0),
         (
             "rel-book-reservation",
             "book",
@@ -161,6 +167,8 @@ def build_class_diagram() -> None:
             "1 — 0..*",
             (1, 0.5, 0, 1),
             ((810, 232), (810, 710), (900, 710)),
+            "diamond",
+            0,
         ),
         (
             "rel-copy-loan",

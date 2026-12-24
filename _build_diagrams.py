@@ -278,12 +278,18 @@ def add_sequence_page(process, index):
                 "rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;"
                 "fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;")
         line = ET.SubElement(graph, "mxCell", {
-            "id": f"lifeline-{participant_index}", "parent": "1", "vertex": "1",
-            "style": "line;strokeColor=#A6B1BF;dashed=1;html=1;"
+            "id": f"lifeline-{participant_index}", "parent": "1", "edge": "1",
+            "style": (
+                "edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;"
+                "dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;"
+            )
         })
-        ET.SubElement(line, "mxGeometry", {
-            "x": str(center_x), "y": "128", "width": "0", "height": "875",
-            "as": "geometry"
+        geometry = ET.SubElement(line, "mxGeometry", {"relative": "1", "as": "geometry"})
+        ET.SubElement(geometry, "mxPoint", {
+            "x": str(center_x), "y": "128", "as": "sourcePoint"
+        })
+        ET.SubElement(geometry, "mxPoint", {
+            "x": str(center_x), "y": "900", "as": "targetPoint"
         })
 
     active_end = 170 + 44 * (len(process["messages"]) - 1)
@@ -336,164 +342,204 @@ save_multipage("sequence-diagrams.drawio", sequence_pages)
 state_specs = [
     {
         "name": "01 Добавление книги",
-        "states": [("form", "Заполнение формы", 170, 230),
-                   ("validate", "Проверка данных и ISBN", 470, 230),
-                   ("save", "Сохранение книги", 800, 230),
-                   ("error", "Показать ошибку", 470, 450)],
-        "edges": [("form", "validate", "Сохранить"),
-                  ("validate", "save", "[корректно]"),
-                  ("validate", "error", "[ошибка]"),
-                  ("error", "form", "Исправить"),
-                  ("save", "final", "Успех")],
+        "nodes": [("login", "Вход в информационную систему", 130, 100, 210, 58),
+                  ("form", "Заполнение формы", 410, 100, 190, 58),
+                  ("check", "Проверка данных и ISBN", 670, 100, 220, 58),
+                  ("save", "Сохранение книги", 1170, 100, 210, 58),
+                  ("error", "Показать ошибку", 760, 350, 210, 58)],
+        "decisions": [("valid", "Данные корректны?", 950, 92, 78, 78)],
+        "bars": [],
+        "edges": [("initial", "login", ""), ("login", "form", ""),
+                  ("form", "check", "Сохранить"), ("check", "valid", ""),
+                  ("valid", "save", "[корректно]"), ("valid", "error", "[ошибка]"),
+                  ("error", "form", "Исправить"), ("save", "final", "Успех")],
     },
     {
         "name": "02 Редактирование книги",
-        "states": [("selected", "Книга выбрана", 140, 230),
-                   ("editing", "Редактирование данных", 410, 230),
-                   ("validate", "Проверка изменений", 680, 230),
-                   ("error", "Показать ошибку", 680, 450),
-                   ("saved", "Изменения сохранены", 990, 230)],
-        "edges": [("selected", "editing", "Изменить"),
-                  ("editing", "validate", "Сохранить"),
-                  ("validate", "saved", "[корректно]"),
-                  ("validate", "error", "[ошибка]"),
-                  ("error", "editing", "Исправить"),
+        "nodes": [("login", "Вход в информационную систему", 100, 100, 210, 58),
+                  ("selected", "Выбор книги", 350, 100, 190, 58),
+                  ("editing", "Редактирование данных", 590, 100, 210, 58),
+                  ("check", "Проверка изменений", 850, 100, 210, 58),
+                  ("saved", "Сохранение изменений", 1330, 100, 220, 58),
+                  ("error", "Показать ошибку", 900, 350, 210, 58)],
+        "decisions": [("valid", "Данные корректны?", 1120, 92, 78, 78)],
+        "bars": [],
+        "edges": [("initial", "login", ""), ("login", "selected", ""),
+                  ("selected", "editing", "Изменить"), ("editing", "check", "Сохранить"),
+                  ("check", "valid", ""), ("valid", "saved", "[корректно]"),
+                  ("valid", "error", "[ошибка]"), ("error", "editing", "Исправить"),
                   ("saved", "final", "Успех")],
     },
     {
         "name": "03 Удаление книги",
-        "states": [("selected", "Книга выбрана", 130, 230),
-                   ("confirm", "Подтверждение удаления", 410, 230),
-                   ("deleting", "Удаление записи", 700, 230),
-                   ("error", "Показать ошибку", 700, 450),
-                   ("deleted", "Книга удалена", 1000, 230)],
-        "edges": [("selected", "confirm", "Удалить"),
-                  ("confirm", "deleting", "Да"),
-                  ("confirm", "final", "Отмена"),
-                  ("deleting", "deleted", "Успех"),
-                  ("deleting", "error", "Ошибка БД"),
-                  ("deleted", "final", "Готово"),
-                  ("error", "final", "Закрыть")],
+        "nodes": [("login", "Вход в информационную систему", 80, 100, 210, 58),
+                  ("selected", "Выбор книги", 330, 100, 190, 58),
+                  ("confirm", "Подтверждение удаления", 570, 100, 220, 58),
+                  ("deleting", "Удаление записи", 1000, 100, 210, 58),
+                  ("updated", "Обновление каталога", 1390, 100, 210, 58),
+                  ("cancel", "Закрыть окно", 740, 360, 190, 58),
+                  ("error", "Показать ошибку", 1100, 360, 210, 58)],
+        "decisions": [("answer", "Удалять?", 830, 92, 78, 78),
+                      ("deleted", "Удалено?", 1250, 92, 78, 78)],
+        "bars": [],
+        "edges": [("initial", "login", ""), ("login", "selected", ""),
+                  ("selected", "confirm", "Удалить"), ("confirm", "answer", ""),
+                  ("answer", "deleting", "[да]"), ("answer", "cancel", "[нет]"),
+                  ("deleting", "deleted", ""), ("deleted", "updated", "[да]"),
+                  ("deleted", "error", "[нет]"), ("updated", "final", "Готово"),
+                  ("cancel", "final", "Отмена"), ("error", "final", "Закрыть")],
     },
     {
         "name": "04 Просмотр каталога",
-        "states": [("opened", "Каталог открыт", 150, 230),
-                   ("loading", "Загрузка списка", 460, 230),
-                   ("displayed", "Список показан", 810, 230),
-                   ("error", "Ошибка загрузки", 460, 450)],
-        "edges": [("opened", "loading", "Запросить книги"),
-                  ("loading", "displayed", "Данные получены"),
-                  ("loading", "error", "Ошибка чтения"),
-                  ("error", "loading", "Повторить"),
-                  ("displayed", "final", "Завершить")],
+        "nodes": [("login", "Вход в информационную систему", 70, 100, 210, 58),
+                  ("open", "Открыть каталог", 320, 100, 190, 58),
+                  ("request", "Запросить данные", 560, 100, 190, 58),
+                  ("books", "Получить книги", 790, 250, 190, 58),
+                  ("availability", "Получить наличие", 1040, 250, 190, 58),
+                  ("compose", "Сформировать список", 1330, 100, 210, 58),
+                  ("shown", "Показать каталог", 1580, 100, 190, 58)],
+        "decisions": [],
+        "bars": [("fork", 820, 180, 210, 12), ("join", 1030, 370, 210, 12)],
+        "edges": [("initial", "login", ""), ("login", "open", ""),
+                  ("open", "request", "Открыть"), ("request", "fork", ""),
+                  ("fork", "books", ""), ("fork", "availability", ""),
+                  ("books", "join", ""), ("availability", "join", ""),
+                  ("join", "compose", ""), ("compose", "shown", ""),
+                  ("shown", "final", "Готово")],
     },
     {
         "name": "05 Поиск книги",
-        "states": [("criteria", "Ввод условий поиска", 120, 230),
-                   ("searching", "Выполнение поиска", 420, 230),
-                   ("found", "Результаты найдены", 800, 140),
-                   ("empty", "Совпадений нет", 800, 350),
-                   ("error", "Показать ошибку", 420, 480)],
-        "edges": [("criteria", "searching", "Запустить поиск"),
-                  ("searching", "found", "[найдены]"),
-                  ("searching", "empty", "[пусто]"),
-                  ("searching", "error", "Ошибка"),
-                  ("error", "criteria", "Повторить"),
-                  ("found", "final", "Готово"),
-                  ("empty", "final", "Готово")],
+        "nodes": [("criteria", "Ввод условий поиска", 100, 100, 210, 58),
+                  ("search", "Выполнение поиска", 360, 100, 210, 58),
+                  ("found", "Показать результаты", 930, 70, 210, 58),
+                  ("empty", "Показать пустой результат", 930, 240, 230, 58),
+                  ("error", "Показать ошибку", 930, 410, 210, 58)],
+        "decisions": [("result", "Результат?", 650, 92, 78, 78)],
+        "bars": [],
+        "edges": [("initial", "criteria", ""), ("criteria", "search", "Запустить поиск"),
+                  ("search", "result", ""), ("result", "found", "[найдены]"),
+                  ("result", "empty", "[пусто]"), ("result", "error", "[ошибка]"),
+                  ("found", "final", "Готово"), ("empty", "final", "Готово"),
+                  ("error", "final", "Закрыть")],
     },
     {
         "name": "06 Просмотр карточки книги",
-        "states": [("selected", "Книга выбрана", 150, 230),
-                   ("loading", "Загрузка карточки", 460, 230),
-                   ("shown", "Карточка показана", 810, 230),
-                   ("missing", "Книга не найдена", 460, 450)],
-        "edges": [("selected", "loading", "Запросить сведения"),
-                  ("loading", "shown", "[найдена]"),
-                  ("loading", "missing", "[не найдена]"),
-                  ("shown", "final", "Завершить"),
-                  ("missing", "final", "Показать сообщение")],
+        "nodes": [("selected", "Выбор книги", 100, 100, 190, 58),
+                  ("request", "Запросить карточку", 350, 100, 210, 58),
+                  ("shown", "Показать карточку", 930, 70, 210, 58),
+                  ("missing", "Показать сообщение", 930, 260, 220, 58)],
+        "decisions": [("exists", "Книга найдена?", 650, 92, 78, 78)],
+        "bars": [],
+        "edges": [("initial", "selected", ""), ("selected", "request", "Открыть"),
+                  ("request", "exists", ""), ("exists", "shown", "[да]"),
+                  ("exists", "missing", "[нет]"), ("shown", "final", "Готово"),
+                  ("missing", "final", "Завершить")],
     },
     {
         "name": "07 Бронирование книги",
-        "states": [("selected", "Книга выбрана", 120, 230),
-                   ("checking", "Проверка наличия", 410, 230),
-                   ("creating", "Создание бронирования", 700, 230),
-                   ("confirmed", "Бронирование подтверждено", 1010, 230),
-                   ("unavailable", "Нет свободных экземпляров", 410, 450)],
-        "edges": [("selected", "checking", "Запрос"),
-                  ("checking", "creating", "[доступна]"),
-                  ("checking", "unavailable", "[нет]"),
-                  ("creating", "confirmed", "Создано"),
-                  ("confirmed", "final", "Готово"),
-                  ("unavailable", "final", "Отказ")],
+        "nodes": [("selected", "Выбор книги", 80, 100, 190, 58),
+                  ("check", "Проверка наличия", 330, 100, 210, 58),
+                  ("create", "Создание бронирования", 930, 70, 230, 58),
+                  ("confirmed", "Показать подтверждение", 1320, 70, 230, 58),
+                  ("unavailable", "Показать отказ", 930, 280, 210, 58)],
+        "decisions": [("available", "Экземпляр доступен?", 650, 92, 78, 78)],
+        "bars": [],
+        "edges": [("initial", "selected", ""), ("selected", "check", "Забронировать"),
+                  ("check", "available", ""), ("available", "create", "[да]"),
+                  ("available", "unavailable", "[нет]"), ("create", "confirmed", ""),
+                  ("confirmed", "final", "Готово"), ("unavailable", "final", "Отказ")],
     },
     {
         "name": "08 Выдача книги",
-        "states": [("request", "Запрос на выдачу", 120, 230),
-                   ("checking", "Поиск экземпляра", 410, 230),
-                   ("registering", "Регистрация выдачи", 700, 230),
-                   ("issued", "Книга выдана", 1010, 230),
-                   ("unavailable", "Экземпляр недоступен", 410, 450)],
-        "edges": [("request", "checking", "Проверить"),
-                  ("checking", "registering", "[свободен]"),
-                  ("checking", "unavailable", "[занят]"),
-                  ("registering", "issued", "Создано"),
-                  ("issued", "final", "Готово"),
-                  ("unavailable", "final", "Отказ")],
+        "nodes": [("request", "Запрос на выдачу", 80, 100, 210, 58),
+                  ("check", "Поиск свободного экземпляра", 330, 100, 240, 58),
+                  ("register", "Регистрация выдачи", 930, 70, 210, 58),
+                  ("issued", "Показать подтверждение", 1320, 70, 230, 58),
+                  ("unavailable", "Показать отказ", 930, 280, 210, 58)],
+        "decisions": [("available", "Экземпляр свободен?", 650, 92, 78, 78)],
+        "bars": [],
+        "edges": [("initial", "request", ""), ("request", "check", "Выдать"),
+                  ("check", "available", ""), ("available", "register", "[да]"),
+                  ("available", "unavailable", "[нет]"), ("register", "issued", ""),
+                  ("issued", "final", "Готово"), ("unavailable", "final", "Отказ")],
     },
     {
         "name": "09 Возврат книги",
-        "states": [("loan", "Активная выдача найдена", 120, 230),
-                   ("checking", "Проверка выдачи", 410, 230),
-                   ("returning", "Регистрация возврата", 700, 230),
-                   ("returned", "Возврат зарегистрирован", 1010, 230),
-                   ("error", "Выдача не активна", 410, 450)],
-        "edges": [("loan", "checking", "Оформить возврат"),
-                  ("checking", "returning", "[активна]"),
-                  ("checking", "error", "[закрыта]"),
-                  ("returning", "returned", "Сохранить"),
-                  ("returned", "final", "Готово"),
-                  ("error", "final", "Отказ")],
+        "nodes": [("loan", "Активная выдача", 80, 100, 190, 58),
+                  ("check", "Проверка выдачи", 330, 100, 210, 58),
+                  ("return", "Регистрация возврата", 930, 70, 220, 58),
+                  ("confirmed", "Показать подтверждение", 1320, 70, 230, 58),
+                  ("error", "Показать ошибку", 930, 280, 210, 58)],
+        "decisions": [("active", "Выдача активна?", 650, 92, 78, 78)],
+        "bars": [],
+        "edges": [("initial", "loan", ""), ("loan", "check", "Оформить возврат"),
+                  ("check", "active", ""), ("active", "return", "[да]"),
+                  ("active", "error", "[нет]"), ("return", "confirmed", "Сохранить"),
+                  ("confirmed", "final", "Готово"), ("error", "final", "Закрыть")],
     },
 ]
 
 
-def add_state_page(spec, index):
-    page, graph = new_page(spec["name"], f"state-{index:02d}", 1900, 760)
+ACTIVITY_STYLE = (
+    "rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;"
+    "fontSize=14;strokeColor=#54657A;fillColor=#F6F8FB;"
+)
+DECISION_STYLE = (
+    "rhombus;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;"
+    "fontSize=12;strokeColor=#54657A;fillColor=#F6F8FB;"
+)
+CONTROL_STYLE = (
+    "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;"
+    "html=1;endArrow=block;endFill=1;strokeColor=#52657D;fontSize=12;"
+    "labelBackgroundColor=#FFFFFF;"
+)
+
+
+def add_activity_edge(graph, edge_id, source, target, label=""):
+    add_edge(graph, edge_id, source, target, label, CONTROL_STYLE)
+
+
+def add_activity_page(spec, index):
+    page, graph = new_page(spec["name"], f"state-{index:02d}", 1900, 900)
     add_box(graph, "title", f"Диаграмма состояния — {spec['name'][3:]}",
-            30, 15, 1000, 40,
+            30, 15, 1800, 40,
             "text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;"
             "fontSize=22;fontStyle=1;strokeColor=none;fillColor=none;")
-    for state_id, label, x, y in spec["states"]:
-        add_box(graph, state_id, label, round(x * 1.5), y, 215, 64)
+    for node_id, label, x, y, width, height in spec["nodes"]:
+        add_box(graph, node_id, label, x, y, width, height, ACTIVITY_STYLE)
+    for decision_id, label, x, y, width, height in spec["decisions"]:
+        add_cell(graph, decision_id, label, DECISION_STYLE, vertex=True,
+                 geometry={"x": str(x), "y": str(y), "width": str(width),
+                           "height": str(height), "as": "geometry"})
+    for bar_id, x, y, width, height in spec["bars"]:
+        add_cell(graph, bar_id, "", "shape=rect;html=1;fillColor=#334155;"
+                 "strokeColor=#334155;rounded=0;", vertex=True,
+                 geometry={"x": str(x), "y": str(y), "width": str(width),
+                           "height": str(height), "as": "geometry"})
     add_cell(graph, "initial", "", "ellipse;html=1;aspect=fixed;fillColor=#334155;"
              "strokeColor=#334155;", vertex=True,
-             geometry={"x": "55", "y": "237", "width": "22", "height": "22",
+             geometry={"x": "35", "y": "118", "width": "22", "height": "22",
                        "as": "geometry"})
-    final_x, final_y = 1750, 249
+    final_x, final_y = 1810, 118
     add_cell(graph, "final", "", "ellipse;html=1;aspect=fixed;fillColor=#FFFFFF;"
              "strokeColor=#334155;strokeWidth=2;", vertex=True,
-             geometry={"x": str(final_x), "y": str(final_y), "width": "26",
-                       "height": "26", "as": "geometry"})
+             geometry={"x": str(final_x), "y": str(final_y), "width": "28",
+                       "height": "28", "as": "geometry"})
     add_cell(graph, "final-inner", "", "ellipse;html=1;aspect=fixed;fillColor=#334155;"
              "strokeColor=#334155;", vertex=True,
-             geometry={"x": str(final_x + 7), "y": str(final_y + 7), "width": "12",
-                       "height": "12", "as": "geometry"})
-    state_for_initial = spec["states"][0][0]
-    add_edge(graph, "transition-initial", "initial", state_for_initial, "",
-             "edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;"
-             "strokeColor=#52657D;")
+             geometry={"x": str(final_x + 7), "y": str(final_y + 7), "width": "14",
+                       "height": "14", "as": "geometry"})
     for edge_index, (source, target, label) in enumerate(spec["edges"], start=1):
-        add_edge(graph, f"transition-{edge_index}", source, target, label)
-    add_box(graph, "legend", "Чёрный круг — начальное состояние. Двойной круг — конечное состояние.",
-            55, 690, 1250, 42,
+        add_activity_edge(graph, f"transition-{edge_index}", source, target, label)
+    add_box(graph, "legend",
+            "Чёрный круг — начало. Двойной круг — завершение. Ромб — условие. Полоса — fork/join.",
+            35, 820, 1500, 36,
             "text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;"
             "fontSize=12;strokeColor=none;fillColor=none;")
     return page
 
 
-state_pages = [add_state_page(spec, index)
+state_pages = [add_activity_page(spec, index)
                for index, spec in enumerate(state_specs, start=1)]
 save_multipage("state-diagrams.drawio", state_pages)
 
@@ -564,10 +610,20 @@ association_style = (
     "html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontSize=12;"
     "labelBackgroundColor=#FFFFFF;"
 )
+composition_style = (
+    "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;"
+    "html=1;endArrow=none;startArrow=diamond;startFill=1;"
+    "strokeColor=#52657D;fontSize=12;labelBackgroundColor=#FFFFFF;"
+)
+aggregation_style = (
+    "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;"
+    "html=1;endArrow=none;startArrow=diamond;startFill=0;"
+    "strokeColor=#52657D;fontSize=12;labelBackgroundColor=#FFFFFF;"
+)
 add_edge(graph, "rel-role-user", "role", "user", "1 — 0..*", association_style)
-add_edge(graph, "rel-book-copy", "book", "copy", "1 — 0..*", association_style)
+add_edge(graph, "rel-book-copy", "book", "copy", "1 — 0..*", composition_style)
 
-add_box(graph, "legend", "Обозначения. «PK» — первичный ключ. «FK» — внешний ключ. «+» — public, «-» — private.",
+add_box(graph, "legend", "Обозначения. «PK» — первичный ключ. «FK» — внешний ключ. «+» — public, «-» — private. Закрашенный ромб — композиция, незакрашенный ромб — агрегация.",
         35, 1000, 800, 48,
         "text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;"
         "fontSize=12;strokeColor=none;fillColor=none;")

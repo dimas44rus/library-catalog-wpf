@@ -11,38 +11,56 @@
         <mxCell id="participant-0" parent="1" vertex="1" value="Библиотекарь" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="15" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-0" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="120" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-0" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="128" as="sourcePoint" />
+            <mxPoint x="120" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-1" parent="1" vertex="1" value="Окно WPF" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="305" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-1" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="410" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-1" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="128" as="sourcePoint" />
+            <mxPoint x="410" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-2" parent="1" vertex="1" value="ViewModel" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="595" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-2" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="700" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-2" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="128" as="sourcePoint" />
+            <mxPoint x="700" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-3" parent="1" vertex="1" value="Сервис предметной области" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="885" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-3" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="990" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-3" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="128" as="sourcePoint" />
+            <mxPoint x="990" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-4" parent="1" vertex="1" value="Репозиторий" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1175" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-4" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1280" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-4" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1280" y="128" as="sourcePoint" />
+            <mxPoint x="1280" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-5" parent="1" vertex="1" value="База данных" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1465" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-5" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1570" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-5" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="128" as="sourcePoint" />
+            <mxPoint x="1570" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="activation-1" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#8496AB;opacity=70;">
           <mxGeometry x="403" y="166" width="14" height="553" as="geometry" />
@@ -151,38 +169,56 @@
         <mxCell id="participant-0" parent="1" vertex="1" value="Библиотекарь" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="15" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-0" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="120" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-0" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="128" as="sourcePoint" />
+            <mxPoint x="120" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-1" parent="1" vertex="1" value="Окно WPF" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="305" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-1" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="410" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-1" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="128" as="sourcePoint" />
+            <mxPoint x="410" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-2" parent="1" vertex="1" value="ViewModel" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="595" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-2" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="700" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-2" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="128" as="sourcePoint" />
+            <mxPoint x="700" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-3" parent="1" vertex="1" value="Сервис предметной области" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="885" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-3" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="990" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-3" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="128" as="sourcePoint" />
+            <mxPoint x="990" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-4" parent="1" vertex="1" value="Репозиторий" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1175" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-4" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1280" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-4" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1280" y="128" as="sourcePoint" />
+            <mxPoint x="1280" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-5" parent="1" vertex="1" value="База данных" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1465" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-5" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1570" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-5" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="128" as="sourcePoint" />
+            <mxPoint x="1570" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="activation-1" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#8496AB;opacity=70;">
           <mxGeometry x="403" y="166" width="14" height="729" as="geometry" />
@@ -315,38 +351,56 @@
         <mxCell id="participant-0" parent="1" vertex="1" value="Библиотекарь" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="15" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-0" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="120" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-0" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="128" as="sourcePoint" />
+            <mxPoint x="120" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-1" parent="1" vertex="1" value="Окно WPF" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="305" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-1" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="410" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-1" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="128" as="sourcePoint" />
+            <mxPoint x="410" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-2" parent="1" vertex="1" value="ViewModel" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="595" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-2" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="700" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-2" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="128" as="sourcePoint" />
+            <mxPoint x="700" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-3" parent="1" vertex="1" value="Сервис предметной области" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="885" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-3" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="990" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-3" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="128" as="sourcePoint" />
+            <mxPoint x="990" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-4" parent="1" vertex="1" value="Репозиторий" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1175" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-4" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1280" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-4" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1280" y="128" as="sourcePoint" />
+            <mxPoint x="1280" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-5" parent="1" vertex="1" value="База данных" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1465" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-5" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1570" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-5" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="128" as="sourcePoint" />
+            <mxPoint x="1570" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="activation-1" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#8496AB;opacity=70;">
           <mxGeometry x="403" y="166" width="14" height="641" as="geometry" />
@@ -467,38 +521,56 @@
         <mxCell id="participant-0" parent="1" vertex="1" value="Читатель" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="15" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-0" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="120" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-0" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="128" as="sourcePoint" />
+            <mxPoint x="120" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-1" parent="1" vertex="1" value="Окно WPF" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="305" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-1" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="410" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-1" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="128" as="sourcePoint" />
+            <mxPoint x="410" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-2" parent="1" vertex="1" value="ViewModel" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="595" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-2" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="700" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-2" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="128" as="sourcePoint" />
+            <mxPoint x="700" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-3" parent="1" vertex="1" value="Сервис предметной области" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="885" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-3" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="990" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-3" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="128" as="sourcePoint" />
+            <mxPoint x="990" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-4" parent="1" vertex="1" value="Репозиторий" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1175" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-4" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1280" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-4" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1280" y="128" as="sourcePoint" />
+            <mxPoint x="1280" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-5" parent="1" vertex="1" value="База данных" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1465" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-5" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1570" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-5" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="128" as="sourcePoint" />
+            <mxPoint x="1570" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="activation-1" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#8496AB;opacity=70;">
           <mxGeometry x="403" y="166" width="14" height="377" as="geometry" />
@@ -583,38 +655,56 @@
         <mxCell id="participant-0" parent="1" vertex="1" value="Читатель" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="15" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-0" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="120" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-0" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="128" as="sourcePoint" />
+            <mxPoint x="120" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-1" parent="1" vertex="1" value="Окно WPF" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="305" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-1" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="410" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-1" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="128" as="sourcePoint" />
+            <mxPoint x="410" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-2" parent="1" vertex="1" value="ViewModel" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="595" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-2" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="700" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-2" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="128" as="sourcePoint" />
+            <mxPoint x="700" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-3" parent="1" vertex="1" value="Сервис предметной области" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="885" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-3" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="990" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-3" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="128" as="sourcePoint" />
+            <mxPoint x="990" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-4" parent="1" vertex="1" value="Репозиторий" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1175" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-4" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1280" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-4" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1280" y="128" as="sourcePoint" />
+            <mxPoint x="1280" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-5" parent="1" vertex="1" value="База данных" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1465" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-5" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1570" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-5" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="128" as="sourcePoint" />
+            <mxPoint x="1570" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="activation-1" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#8496AB;opacity=70;">
           <mxGeometry x="403" y="166" width="14" height="377" as="geometry" />
@@ -699,38 +789,56 @@
         <mxCell id="participant-0" parent="1" vertex="1" value="Читатель" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="15" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-0" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="120" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-0" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="128" as="sourcePoint" />
+            <mxPoint x="120" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-1" parent="1" vertex="1" value="Окно WPF" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="305" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-1" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="410" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-1" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="128" as="sourcePoint" />
+            <mxPoint x="410" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-2" parent="1" vertex="1" value="ViewModel" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="595" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-2" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="700" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-2" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="128" as="sourcePoint" />
+            <mxPoint x="700" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-3" parent="1" vertex="1" value="Сервис предметной области" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="885" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-3" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="990" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-3" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="128" as="sourcePoint" />
+            <mxPoint x="990" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-4" parent="1" vertex="1" value="Репозиторий" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1175" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-4" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1280" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-4" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1280" y="128" as="sourcePoint" />
+            <mxPoint x="1280" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-5" parent="1" vertex="1" value="База данных" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1465" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-5" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1570" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-5" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="128" as="sourcePoint" />
+            <mxPoint x="1570" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="activation-1" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#8496AB;opacity=70;">
           <mxGeometry x="403" y="166" width="14" height="377" as="geometry" />
@@ -815,38 +923,56 @@
         <mxCell id="participant-0" parent="1" vertex="1" value="Читатель" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="15" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-0" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="120" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-0" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="128" as="sourcePoint" />
+            <mxPoint x="120" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-1" parent="1" vertex="1" value="Окно WPF" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="305" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-1" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="410" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-1" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="128" as="sourcePoint" />
+            <mxPoint x="410" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-2" parent="1" vertex="1" value="ViewModel" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="595" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-2" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="700" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-2" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="128" as="sourcePoint" />
+            <mxPoint x="700" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-3" parent="1" vertex="1" value="Сервис предметной области" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="885" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-3" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="990" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-3" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="128" as="sourcePoint" />
+            <mxPoint x="990" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-4" parent="1" vertex="1" value="Репозиторий" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1175" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-4" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1280" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-4" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1280" y="128" as="sourcePoint" />
+            <mxPoint x="1280" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-5" parent="1" vertex="1" value="База данных" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1465" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-5" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1570" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-5" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="128" as="sourcePoint" />
+            <mxPoint x="1570" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="activation-1" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#8496AB;opacity=70;">
           <mxGeometry x="403" y="166" width="14" height="553" as="geometry" />
@@ -955,38 +1081,56 @@
         <mxCell id="participant-0" parent="1" vertex="1" value="Библиотекарь" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="15" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-0" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="120" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-0" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="128" as="sourcePoint" />
+            <mxPoint x="120" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-1" parent="1" vertex="1" value="Окно WPF" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="305" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-1" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="410" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-1" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="128" as="sourcePoint" />
+            <mxPoint x="410" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-2" parent="1" vertex="1" value="ViewModel" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="595" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-2" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="700" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-2" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="128" as="sourcePoint" />
+            <mxPoint x="700" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-3" parent="1" vertex="1" value="Сервис предметной области" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="885" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-3" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="990" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-3" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="128" as="sourcePoint" />
+            <mxPoint x="990" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-4" parent="1" vertex="1" value="Репозиторий" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1175" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-4" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1280" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-4" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1280" y="128" as="sourcePoint" />
+            <mxPoint x="1280" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-5" parent="1" vertex="1" value="База данных" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1465" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-5" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1570" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-5" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="128" as="sourcePoint" />
+            <mxPoint x="1570" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="activation-1" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#8496AB;opacity=70;">
           <mxGeometry x="403" y="166" width="14" height="553" as="geometry" />
@@ -1095,38 +1239,56 @@
         <mxCell id="participant-0" parent="1" vertex="1" value="Библиотекарь" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="15" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-0" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="120" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-0" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="128" as="sourcePoint" />
+            <mxPoint x="120" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-1" parent="1" vertex="1" value="Окно WPF" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="305" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-1" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="410" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-1" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="128" as="sourcePoint" />
+            <mxPoint x="410" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-2" parent="1" vertex="1" value="ViewModel" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="595" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-2" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="700" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-2" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="128" as="sourcePoint" />
+            <mxPoint x="700" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-3" parent="1" vertex="1" value="Сервис предметной области" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="885" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-3" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="990" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-3" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="990" y="128" as="sourcePoint" />
+            <mxPoint x="990" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-4" parent="1" vertex="1" value="Репозиторий" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1175" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-4" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1280" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-4" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1280" y="128" as="sourcePoint" />
+            <mxPoint x="1280" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="participant-5" parent="1" vertex="1" value="База данных" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;strokeColor=#54657A;fillColor=#EAF0F7;">
           <mxGeometry x="1465" y="80" width="210" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="lifeline-5" parent="1" vertex="1" style="line;strokeColor=#A6B1BF;dashed=1;html=1;">
-          <mxGeometry x="1570" y="128" width="0" height="875" as="geometry" />
+        <mxCell id="lifeline-5" parent="1" edge="1" style="edgeStyle=none;html=1;strokeColor=#8090A4;strokeWidth=1.5;dashed=1;dashPattern=6 6;startArrow=none;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="128" as="sourcePoint" />
+            <mxPoint x="1570" y="900" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="activation-1" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DCE8F5;strokeColor=#8496AB;opacity=70;">
           <mxGeometry x="403" y="166" width="14" height="553" as="geometry" />

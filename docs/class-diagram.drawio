@@ -38,10 +38,10 @@
         <mxCell id="rel-role-user" parent="1" edge="1" source="role" target="user" value="1 — 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontFamily=Arial;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rel-book-copy" parent="1" edge="1" source="book" target="copy" value="1 — 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontFamily=Arial;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+        <mxCell id="rel-book-copy" parent="1" edge="1" source="book" target="copy" value="1 — 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=diamond;strokeColor=#52657D;fontFamily=Arial;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startFill=1;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="legend" parent="1" vertex="1" value="Обозначения. «PK» — первичный ключ. «FK» — внешний ключ. «+» — public, «-» — private." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;strokeColor=none;fillColor=none;">
+        <mxCell id="legend" parent="1" vertex="1" value="Обозначения. «PK» — первичный ключ. «FK» — внешний ключ. «+» — public, «-» — private. Закрашенный ромб — композиция, незакрашенный ромб — агрегация." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;strokeColor=none;fillColor=none;">
           <mxGeometry x="35" y="1000" width="800" height="48" as="geometry" />
         </mxCell>
         <mxCell id="relationship-note" parent="1" vertex="1" value="Связи по внешним ключам. User.roleId → Role.roleId. BookCopy.bookId → Book.bookId. Reservation.userId/bookId → User/Book. Loan.userId/copyId → User/BookCopy." style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=12;strokeColor=#9DAABA;fillColor=#FFF9E8;">
@@ -50,7 +50,7 @@
         <mxCell id="availability-note" parent="1" vertex="1" value="Атрибута «Статус» нет. Экземпляр доступен, если отсутствует выдача с returnedAt = NULL." style="shape=note;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=12;strokeColor=#9DAABA;fillColor=#FFF9E8;">
           <mxGeometry x="35" y="1060" width="1575" height="36" as="geometry" />
         </mxCell>
-        <mxCell id="rel-user-reservation" parent="1" edge="1" source="user" target="reservation" value="1 — 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontFamily=Arial;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+        <mxCell id="rel-user-reservation" parent="1" edge="1" source="user" target="reservation" value="1 — 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=diamond;strokeColor=#52657D;fontFamily=Arial;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;startFill=0;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="rel-book-reservation" parent="1" edge="1" source="book" target="reservation" value="1 — 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontFamily=Arial;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.3;exitY=1;entryX=1;entryY=0;">
@@ -61,7 +61,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="rel-user-loan" parent="1" edge="1" source="user" target="loan" value="1 — 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontFamily=Arial;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=1;">
+        <mxCell id="rel-user-loan" parent="1" edge="1" source="user" target="loan" value="1 — 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=diamond;strokeColor=#52657D;fontFamily=Arial;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=1;startFill=0;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="810" y="232" />
