@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Codex" version="32.4.1">
+  <diagram id="er-library" name="ER-диаграмма">
+    <mxGraphModel dx="1260" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1260" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="ER-диаграмма — Библиотечный каталог" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=22;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="30" y="15" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" vertex="1" value="Логическая структура данных, согласованная с диаграммой классов проекта." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Arial;fontSize=12;fontColor=#475569;">
+          <mxGeometry x="30" y="58" width="1200" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="role" parent="1" vertex="1" value="&lt;b&gt;ROLE&lt;/b&gt;&lt;hr&gt;PK roleId: int&lt;br&gt;name: string" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=13;strokeColor=#54657A;fillColor=#EAF0F7;">
+          <mxGeometry x="60" y="150" width="250" height="165" as="geometry" />
+        </mxCell>
+        <mxCell id="user" parent="1" vertex="1" value="&lt;b&gt;USER&lt;/b&gt;&lt;hr&gt;PK userId: int&lt;br&gt;FK roleId: int&lt;br&gt;fullName: string&lt;br&gt;email: string" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=13;strokeColor=#54657A;fillColor=#EAF0F7;">
+          <mxGeometry x="440" y="150" width="300" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="book" parent="1" vertex="1" value="&lt;b&gt;BOOK&lt;/b&gt;&lt;hr&gt;PK bookId: int&lt;br&gt;ISBN: string&lt;br&gt;title: string&lt;br&gt;author: string&lt;br&gt;publisher: string&lt;br&gt;publishedYear: int" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=13;strokeColor=#54657A;fillColor=#EAF0F7;">
+          <mxGeometry x="900" y="150" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="reservation" parent="1" vertex="1" value="&lt;b&gt;RESERVATION&lt;/b&gt;&lt;hr&gt;PK reservationId: int&lt;br&gt;FK userId: int&lt;br&gt;FK bookId: int&lt;br&gt;createdAt: DateTime&lt;br&gt;fulfilledAt: DateTime?" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=13;strokeColor=#54657A;fillColor=#EAF0F7;">
+          <mxGeometry x="60" y="500" width="300" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="loan" parent="1" vertex="1" value="&lt;b&gt;LOAN&lt;/b&gt;&lt;hr&gt;PK loanId: int&lt;br&gt;FK userId: int&lt;br&gt;FK copyId: int&lt;br&gt;issuedAt: DateTime&lt;br&gt;dueAt: DateTime&lt;br&gt;returnedAt: DateTime?" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=13;strokeColor=#54657A;fillColor=#EAF0F7;">
+          <mxGeometry x="440" y="500" width="300" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="copy" parent="1" vertex="1" value="&lt;b&gt;BOOK_COPY&lt;/b&gt;&lt;hr&gt;PK copyId: int&lt;br&gt;FK bookId: int&lt;br&gt;inventoryNumber: string" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=13;strokeColor=#54657A;fillColor=#EAF0F7;">
+          <mxGeometry x="900" y="500" width="300" height="165" as="geometry" />
+        </mxCell>
+        <mxCell id="role-user" parent="1" edge="1" source="role" target="user" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="user-reservation" parent="1" edge="1" source="user" target="reservation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" value="1 : N">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="245" />
+              <mxPoint x="350" y="430" />
+              <mxPoint x="210" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="book-reservation" parent="1" edge="1" source="book" target="reservation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" value="1 : N">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="260" />
+              <mxPoint x="820" y="450" />
+              <mxPoint x="360" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="user-loan" parent="1" edge="1" source="user" target="loan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="book-copy" parent="1" edge="1" source="book" target="copy" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="copy-loan" parent="1" edge="1" source="copy" target="loan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" vertex="1" value="PK — первичный ключ. FK — внешний ключ. ? — необязательное значение. ISBN и inventoryNumber проверяются на уникальность в проектной модели." style="shape=note;whiteSpace=wrap;html=1;size=18;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;strokeColor=#9DAABA;fillColor=#FFF9E8;">
+          <mxGeometry x="60" y="755" width="1140" height="52" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

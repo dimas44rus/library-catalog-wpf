@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Codex" version="32.4.1">
+  <diagram id="deployment-library" name="Диаграмма развёртывания">
+    <mxGraphModel dx="1260" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1260" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="Диаграмма развёртывания — Библиотечный каталог" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=22;fontStyle=1;strokeColor=none;fillColor=none;">
+          <mxGeometry x="30" y="15" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" vertex="1" value="Логическая схема размещения WPF-клиента и базы данных." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontFamily=Arial;fontSize=12;fontColor=#475569;">
+          <mxGeometry x="30" y="58" width="1200" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" vertex="1" value="Пользователь" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#54657A;fillColor=#F6F8FB;fontSize=13;">
+          <mxGeometry x="70" y="360" width="130" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="workstation" parent="1" vertex="1" value="«device»&lt;br&gt;&lt;b&gt;Рабочая станция&lt;/b&gt;&lt;br&gt;Windows" style="shape=rect3d;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=12;fontSize=14;strokeColor=#54657A;fillColor=#EAF0F7;">
+          <mxGeometry x="250" y="165" width="470" height="535" as="geometry" />
+        </mxCell>
+        <mxCell id="application" parent="1" vertex="1" value="«executionEnvironment» .NET / WPF&lt;br&gt;&lt;hr&gt;&lt;b&gt;LibraryCatalog.exe&lt;/b&gt;&lt;br&gt;&lt;br&gt;Presentation: CatalogWindow&lt;br&gt;ViewModel: MVVM&lt;br&gt;Services: BookCatalogService,&lt;br&gt;ReservationService, LoanService&lt;br&gt;Data access: repository" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=13;strokeColor=#54657A;fillColor=#F6F8FB;">
+          <mxGeometry x="295" y="285" width="380" height="335" as="geometry" />
+        </mxCell>
+        <mxCell id="database-server" parent="1" vertex="1" value="«device»&lt;br&gt;&lt;b&gt;Сервер данных&lt;/b&gt;" style="shape=rect3d;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacingTop=12;fontSize=14;strokeColor=#54657A;fillColor=#EAF0F7;">
+          <mxGeometry x="880" y="260" width="300" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="database" parent="1" vertex="1" value="«database»&lt;br&gt;&lt;b&gt;Библиотечный каталог&lt;/b&gt;&lt;br&gt;Role, User, Book,&lt;br&gt;BookCopy, Reservation, Loan" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=13;strokeColor=#54657A;fillColor=#F6F8FB;">
+          <mxGeometry x="915" y="385" width="230" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="uses-app" parent="1" edge="1" source="actor" target="application" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="работает с">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="data-access" parent="1" edge="1" source="application" target="database" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#52657D;fontSize=12;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="доступ к данным">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="755" y="452" />
+              <mxPoint x="835" y="452" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" parent="1" vertex="1" value="Схема отражает проектный вариант. Конкретная СУБД и параметры сети в репозитории не заданы." style="shape=note;whiteSpace=wrap;html=1;size=18;align=left;verticalAlign=middle;spacingLeft=12;fontSize=12;strokeColor=#9DAABA;fillColor=#FFF9E8;">
+          <mxGeometry x="250" y="735" width="930" height="52" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
